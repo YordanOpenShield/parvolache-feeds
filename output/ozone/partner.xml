@@ -73604,9 +73604,9 @@
   <item>
     <catalog_num>69912061671761</catalog_num>
     <name><![CDATA[Адвент календар Mystery Dumpling]]></name>
-    <price>18.00</price>
-    <price_client>12.60</price_client>
-    <available>Не</available>
+    <price>24.00</price>
+    <price_client>16.80</price_client>
+    <available>Да</available>
     <barcode><![CDATA[69912061671761]]></barcode>
     <brand><![CDATA[N/A]]></brand>
     <category></category>
@@ -73631,6 +73631,28 @@
     <available>Да</available>
     <barcode><![CDATA[5906601706196]]></barcode>
     <brand><![CDATA[Derform]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>6991206167178</catalog_num>
+    <name><![CDATA[Адвент календар Mystery Dumpling Squishy]]></name>
+    <price>24.00</price>
+    <price_client>16.80</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[6991206167178]]></barcode>
+    <brand><![CDATA[N/A]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>6991206167179</catalog_num>
+    <name><![CDATA[Адвент календар Mystery Block World]]></name>
+    <price>24.00</price>
+    <price_client>16.80</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[6991206167179]]></barcode>
+    <brand><![CDATA[N/A]]></brand>
     <category></category>
     <color><![CDATA[N/A]]></color>
   </item>
