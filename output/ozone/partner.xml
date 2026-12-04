@@ -23127,7 +23127,7 @@
     <name><![CDATA[BackUP Grey Manga ученическа раница 6 X 41]]></name>
     <price>45.97</price>
     <price_client>32.18</price_client>
-    <available>Не</available>
+    <available>Да</available>
     <barcode><![CDATA[5901130101351]]></barcode>
     <brand><![CDATA[BackUp]]></brand>
     <category></category>
@@ -35953,7 +35953,7 @@
     <name><![CDATA[HORSES 25 куфарче с дръжка 10 см]]></name>
     <price>11.50</price>
     <price_client>8.05</price_client>
-    <available>Да</available>
+    <available>Не</available>
     <barcode><![CDATA[5901130104086]]></barcode>
     <brand><![CDATA[Derform]]></brand>
     <category></category>
@@ -73741,6 +73741,28 @@
     <available>Да</available>
     <barcode><![CDATA[5903728720418]]></barcode>
     <brand><![CDATA[Cherry Pazzi]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>69912061671770</catalog_num>
+    <name><![CDATA[Кукла K-pop Demon Hunters Rumi]]></name>
+    <price>8.50</price>
+    <price_client>5.95</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[69912061671770]]></barcode>
+    <brand><![CDATA[N/A]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>69912061671771</catalog_num>
+    <name><![CDATA[Играчка Squishy Grinch Mystery Dumpling]]></name>
+    <price>7.50</price>
+    <price_client>5.25</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[69912061671771]]></barcode>
+    <brand><![CDATA[N/A]]></brand>
     <category></category>
     <color><![CDATA[N/A]]></color>
   </item>
