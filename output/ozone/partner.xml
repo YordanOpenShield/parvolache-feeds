@@ -41838,7 +41838,7 @@
     <name><![CDATA[Cherry Pazzi Пъзел 500 ел. Гледка от луната]]></name>
     <price>9.66</price>
     <price_client>7.84</price_client>
-    <available>Да</available>
+    <available>Не</available>
     <barcode><![CDATA[5903728720036]]></barcode>
     <brand><![CDATA[Cherry Pazzi]]></brand>
     <category></category>
@@ -73708,6 +73708,39 @@
     <available>Да</available>
     <barcode><![CDATA[6971589483857]]></barcode>
     <brand><![CDATA[N/A]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>20395</catalog_num>
+    <name><![CDATA[Cherry Pazzi Пъзел 500 ел. Това е любов]]></name>
+    <price>9.66</price>
+    <price_client>7.84</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[5903728720395]]></barcode>
+    <brand><![CDATA[Cherry Pazzi]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>20470</catalog_num>
+    <name><![CDATA[Cherry Pazzi Пъзел 500 ел. Коледно настроение]]></name>
+    <price>9.66</price>
+    <price_client>7.84</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[5903728720470]]></barcode>
+    <brand><![CDATA[Cherry Pazzi]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>20418</catalog_num>
+    <name><![CDATA[Cherry Pazzi Пъзел 500 ел. Зимни пожелания]]></name>
+    <price>9.66</price>
+    <price_client>7.84</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[5903728720418]]></barcode>
+    <brand><![CDATA[Cherry Pazzi]]></brand>
     <category></category>
     <color><![CDATA[N/A]]></color>
   </item>
