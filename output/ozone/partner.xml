@@ -34541,17 +34541,6 @@
     <color><![CDATA[N/A]]></color>
   </item>
   <item>
-    <catalog_num>664465</catalog_num>
-    <name><![CDATA[SILVER CATS ученическа раница]]></name>
-    <price>53.69</price>
-    <price_client>37.58</price_client>
-    <available>Не</available>
-    <barcode><![CDATA[5903235664465]]></barcode>
-    <brand><![CDATA[St.Majewski]]></brand>
-    <category></category>
-    <color><![CDATA[N/A]]></color>
-  </item>
-  <item>
     <catalog_num>664502</catalog_num>
     <name><![CDATA[SILVER CATS овален несесер]]></name>
     <price>10.17</price>
@@ -66280,7 +66269,7 @@
     <name><![CDATA[SONIC плюшена играчка 30 см Shadow the Hedgehog]]></name>
     <price>11.50</price>
     <price_client>8.05</price_client>
-    <available>Да</available>
+    <available>Не</available>
     <barcode><![CDATA[81851102981576]]></barcode>
     <brand><![CDATA[Disney]]></brand>
     <category></category>
