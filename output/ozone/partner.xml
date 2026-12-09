@@ -73518,7 +73518,7 @@
     <name><![CDATA[K-POP детски гримове в куфар]]></name>
     <price>18.90</price>
     <price_client>13.00</price_client>
-    <available>Да</available>
+    <available>Не</available>
     <barcode><![CDATA[6991205590721]]></barcode>
     <brand><![CDATA[Coriex]]></brand>
     <category></category>
@@ -73774,6 +73774,270 @@
     <available>Да</available>
     <barcode><![CDATA[699120616717702]]></barcode>
     <brand><![CDATA[N/A]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>704147</catalog_num>
+    <name><![CDATA[KIDEA Създай 3D букет Cute]]></name>
+    <price>7.90</price>
+    <price_client>5.53</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[5906601704147]]></barcode>
+    <brand><![CDATA[KIDEA]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>704130</catalog_num>
+    <name><![CDATA[KIDEA Създай 3D букет Love]]></name>
+    <price>7.90</price>
+    <price_client>5.53</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[5906601704130]]></barcode>
+    <brand><![CDATA[KIDEA]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>704161</catalog_num>
+    <name><![CDATA[KIDEA тънкописци Premium в метална кутия 32 цвята]]></name>
+    <price>12.90</price>
+    <price_client>9.03</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[5906601704161]]></barcode>
+    <brand><![CDATA[KIDEA]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>704352</catalog_num>
+    <name><![CDATA[KIDEA Kitty логическа игра пъзел]]></name>
+    <price>5.90</price>
+    <price_client>4.13</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[5906601704352]]></barcode>
+    <brand><![CDATA[KIDEA]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>704376</catalog_num>
+    <name><![CDATA[KIDEA Pixel логическа игра пъзел]]></name>
+    <price>5.90</price>
+    <price_client>4.13</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[5906601704376]]></barcode>
+    <brand><![CDATA[KIDEA]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>704093</catalog_num>
+    <name><![CDATA[KIDEA Холограмни картини Unicorn]]></name>
+    <price>3.50</price>
+    <price_client>2.45</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[5906601704093]]></barcode>
+    <brand><![CDATA[KIDEA]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>704109</catalog_num>
+    <name><![CDATA[KIDEA Холограмни картини Princess]]></name>
+    <price>3.50</price>
+    <price_client>2.45</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[5906601704109]]></barcode>
+    <brand><![CDATA[KIDEA]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>704369</catalog_num>
+    <name><![CDATA[KIDEA Създай сам кристални бижута]]></name>
+    <price>5.50</price>
+    <price_client>3.85</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[5906601704369]]></barcode>
+    <brand><![CDATA[KIDEA]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>704260</catalog_num>
+    <name><![CDATA[KIDEA водни мъниста]]></name>
+    <price>5.50</price>
+    <price_client>3.85</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[5906601704260]]></barcode>
+    <brand><![CDATA[KIDEA]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>704338</catalog_num>
+    <name><![CDATA[KIDEA Style & Shine кутия за творчество]]></name>
+    <price>6.90</price>
+    <price_client>4.83</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[5906601704338]]></barcode>
+    <brand><![CDATA[KIDEA]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>704154</catalog_num>
+    <name><![CDATA[KIDEA двувърхи маркери с четка в декоративна кутия 32 цвята]]></name>
+    <price>13.90</price>
+    <price_client>9.73</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[5906601704154]]></barcode>
+    <brand><![CDATA[KIDEA]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>704253</catalog_num>
+    <name><![CDATA[KIDEA Кутия изненада]]></name>
+    <price>5.90</price>
+    <price_client>4.13</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[5906601704253]]></barcode>
+    <brand><![CDATA[KIDEA]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>704451</catalog_num>
+    <name><![CDATA[KIDEA Game пъзел със стикери]]></name>
+    <price>3.90</price>
+    <price_client>2.73</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[5906601704451]]></barcode>
+    <brand><![CDATA[KIDEA]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>704468</catalog_num>
+    <name><![CDATA[KIDEA Magic пъзел със стикери]]></name>
+    <price>3.90</price>
+    <price_client>2.73</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[5906601704468]]></barcode>
+    <brand><![CDATA[KIDEA]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>704123</catalog_num>
+    <name><![CDATA[KIDEA Cheerful hamster tummy творчески комплект]]></name>
+    <price>4.50</price>
+    <price_client>3.15</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[5906601704123]]></barcode>
+    <brand><![CDATA[KIDEA]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>704116</catalog_num>
+    <name><![CDATA[KIDEA Cat happy belly творчески комплект]]></name>
+    <price>4.50</price>
+    <price_client>3.15</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[5906601704116]]></barcode>
+    <brand><![CDATA[KIDEA]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>714276</catalog_num>
+    <name><![CDATA[KIDEA бележник въртележка Животни]]></name>
+    <price>5.50</price>
+    <price_client>3.85</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[5906601714276]]></barcode>
+    <brand><![CDATA[KIDEA]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>714269</catalog_num>
+    <name><![CDATA[KIDEA бележник въртележка Принцеса]]></name>
+    <price>6.50</price>
+    <price_client>4.55</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[5906601714269]]></barcode>
+    <brand><![CDATA[KIDEA]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>714252</catalog_num>
+    <name><![CDATA[KIDEA бележник въртележка Еднорог]]></name>
+    <price>7.50</price>
+    <price_client>5.25</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[5906601714252]]></barcode>
+    <brand><![CDATA[KIDEA]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>714214</catalog_num>
+    <name><![CDATA[KIDEA Capybara творчески комплект]]></name>
+    <price>8.00</price>
+    <price_client>5.60</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[5906601714214]]></barcode>
+    <brand><![CDATA[KIDEA]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>714221</catalog_num>
+    <name><![CDATA[KIDEA Unicorn творчески комплект]]></name>
+    <price>8.00</price>
+    <price_client>5.60</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[5906601714221]]></barcode>
+    <brand><![CDATA[KIDEA]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>714207</catalog_num>
+    <name><![CDATA[KIDEA Cleo and Frank 47 творчески комплект]]></name>
+    <price>8.00</price>
+    <price_client>5.60</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[5906601714207]]></barcode>
+    <brand><![CDATA[KIDEA]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>712821</catalog_num>
+    <name><![CDATA[KIDEA двойна острилка с гума книжка Cute]]></name>
+    <price>1.80</price>
+    <price_client>1.26</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[5906601712821]]></barcode>
+    <brand><![CDATA[KIDEA]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>704178</catalog_num>
+    <name><![CDATA[KIDEA рисуване с ефект Rainbow]]></name>
+    <price>5.50</price>
+    <price_client>3.85</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[5906601704178]]></barcode>
+    <brand><![CDATA[KIDEA]]></brand>
     <category></category>
     <color><![CDATA[N/A]]></color>
   </item>
