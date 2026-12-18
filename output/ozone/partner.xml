@@ -74085,4 +74085,26 @@
     <category></category>
     <color><![CDATA[N/A]]></color>
   </item>
+  <item>
+    <catalog_num>81998</catalog_num>
+    <name><![CDATA[CLEO AND FRANK 30 портмоне]]></name>
+    <price>6.60</price>
+    <price_client>6.60</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[5901130081998]]></barcode>
+    <brand><![CDATA[Derform]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>51014</catalog_num>
+    <name><![CDATA[CARS портмоне]]></name>
+    <price>6.60</price>
+    <price_client>4.62</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[5901130051014]]></barcode>
+    <brand><![CDATA[Derform]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
 </products>
