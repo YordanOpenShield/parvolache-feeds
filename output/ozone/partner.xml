@@ -18287,7 +18287,7 @@
     <name><![CDATA[MINNIE 28 рисувателен комплект 71 ел.]]></name>
     <price>15.29</price>
     <price_client>10.70</price_client>
-    <available>Не</available>
+    <available>Да</available>
     <barcode><![CDATA[5901130090662]]></barcode>
     <brand><![CDATA[KIDEA]]></brand>
     <category></category>
@@ -74071,6 +74071,17 @@
     <available>Да</available>
     <barcode><![CDATA[69912061671773]]></barcode>
     <brand><![CDATA[N/A]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>84135</catalog_num>
+    <name><![CDATA[CLEO and FRANK 30  рисувателен комплект 71 ел.]]></name>
+    <price>13.75</price>
+    <price_client>9.63</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[5901130084135]]></barcode>
+    <brand><![CDATA[KIDEA]]></brand>
     <category></category>
     <color><![CDATA[N/A]]></color>
   </item>
