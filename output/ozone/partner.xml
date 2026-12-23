@@ -40548,7 +40548,7 @@
   </item>
   <item>
     <catalog_num>700736</catalog_num>
-    <name><![CDATA[KIDEA гел Пуканки 6 цв.]]></name>
+    <name><![CDATA[KIDEA Popcorn гел маркери Пуканки 6 цв.]]></name>
     <price>3.53</price>
     <price_client>2.47</price_client>
     <available>Не</available>
@@ -42135,7 +42135,7 @@
     <name><![CDATA[Cherry Pazzi Пъзел 2000 ел. Красавицата и морето]]></name>
     <price>17.84</price>
     <price_client>14.28</price_client>
-    <available>Не</available>
+    <available>Да</available>
     <barcode><![CDATA[5903728750064]]></barcode>
     <brand><![CDATA[Cherry Pazzi]]></brand>
     <category></category>
@@ -74115,6 +74115,17 @@
     <available>Да</available>
     <barcode><![CDATA[8712645282223]]></barcode>
     <brand><![CDATA[Vadobag]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>5838-12</catalog_num>
+    <name><![CDATA[Puffy Pop 3D маркери Popcorn 12 цв.]]></name>
+    <price>25.50</price>
+    <price_client>17.85</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[9341736102813]]></barcode>
+    <brand><![CDATA[KIDEA]]></brand>
     <category></category>
     <color><![CDATA[N/A]]></color>
   </item>
