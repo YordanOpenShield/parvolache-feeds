@@ -8992,7 +8992,7 @@
     <name><![CDATA[BARBIE таен дневник с пайети и химикалка]]></name>
     <price>15.29</price>
     <price_client>10.70</price_client>
-    <available>Не</available>
+    <available>Да</available>
     <barcode><![CDATA[8032780948304]]></barcode>
     <brand><![CDATA[Disney]]></brand>
     <category></category>
@@ -9289,7 +9289,7 @@
     <name><![CDATA[SPIDERMAN рисувателен комплект 52 ел.]]></name>
     <price>12.27</price>
     <price_client>8.59</price_client>
-    <available>Не</available>
+    <available>Да</available>
     <barcode><![CDATA[8032780948359]]></barcode>
     <brand><![CDATA[Disney]]></brand>
     <category></category>
@@ -20487,7 +20487,7 @@
     <name><![CDATA[CARS 50 престилка за рисуване]]></name>
     <price>6.95</price>
     <price_client>4.87</price_client>
-    <available>Не</available>
+    <available>Да</available>
     <barcode><![CDATA[5901130087419]]></barcode>
     <brand><![CDATA[Derform]]></brand>
     <category></category>
@@ -42135,7 +42135,7 @@
     <name><![CDATA[Cherry Pazzi Пъзел 2000 ел. Красавицата и морето]]></name>
     <price>17.84</price>
     <price_client>14.28</price_client>
-    <available>Да</available>
+    <available>Не</available>
     <barcode><![CDATA[5903728750064]]></barcode>
     <brand><![CDATA[Cherry Pazzi]]></brand>
     <category></category>
