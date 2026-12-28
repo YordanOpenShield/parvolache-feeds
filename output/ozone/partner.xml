@@ -73527,8 +73527,8 @@
   <item>
     <catalog_num>125606</catalog_num>
     <name><![CDATA[Minecraft конструктор с магнитни кубчета 150 бр.]]></name>
-    <price>29.90</price>
-    <price_client>20.93</price_client>
+    <price>26.90</price>
+    <price_client>18.83</price_client>
     <available>Да</available>
     <barcode><![CDATA[699120742449915]]></barcode>
     <brand><![CDATA[N/A]]></brand>
@@ -74169,6 +74169,17 @@
     <price_client>24.85</price_client>
     <available>Да</available>
     <barcode><![CDATA[5905991096702]]></barcode>
+    <brand><![CDATA[N/A]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>16519</catalog_num>
+    <name><![CDATA[Minecraft конструктор с магнитни кубчета 200 бр.]]></name>
+    <price>29.90</price>
+    <price_client>20.93</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[699120742449916]]></barcode>
     <brand><![CDATA[N/A]]></brand>
     <category></category>
     <color><![CDATA[N/A]]></color>
