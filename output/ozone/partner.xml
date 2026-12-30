@@ -74120,7 +74120,7 @@
   </item>
   <item>
     <catalog_num>DM-875</catalog_num>
-    <name><![CDATA[Puffy Pop 3D маркери Popcorn 12 цв.]]></name>
+    <name><![CDATA[Puffy Fluffy Pop 3D маркери Popcorn 12 цв.]]></name>
     <price>23.90</price>
     <price_client>16.73</price_client>
     <available>Да</available>
@@ -74142,11 +74142,11 @@
   </item>
   <item>
     <catalog_num>Z54-8</catalog_num>
-    <name><![CDATA[Puffy Pop 3D маркери Popcorn 8 цв.]]></name>
+    <name><![CDATA[Puffy Pop Velvet 3D маркери Popcorn 8 цв.]]></name>
     <price>16.90</price>
     <price_client>11.83</price_client>
     <available>Да</available>
-    <barcode><![CDATA[9341736102813]]></barcode>
+    <barcode><![CDATA[4714020968252]]></barcode>
     <brand><![CDATA[KIDEA]]></brand>
     <category></category>
     <color><![CDATA[N/A]]></color>
@@ -74181,6 +74181,50 @@
     <available>Да</available>
     <barcode><![CDATA[699120742449916]]></barcode>
     <brand><![CDATA[N/A]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>Z54-86</catalog_num>
+    <name><![CDATA[Комплект 2 бр. Puffy Pop 3D маркери 14 цв.]]></name>
+    <price>28.90</price>
+    <price_client>20.23</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[N/A]]></barcode>
+    <brand><![CDATA[KIDEA]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>Z54-6-12</catalog_num>
+    <name><![CDATA[Комплект 2 бр. Puffy Pop 3D маркери]]></name>
+    <price>36.90</price>
+    <price_client>25.83</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[N/A]]></barcode>
+    <brand><![CDATA[KIDEA]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>Z53-8</catalog_num>
+    <name><![CDATA[Puffy Pop 3D маркери Popcorn 8 цв.]]></name>
+    <price>22.90</price>
+    <price_client>16.03</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[N/A]]></barcode>
+    <brand><![CDATA[KIDEA]]></brand>
+    <category></category>
+    <color><![CDATA[N/A]]></color>
+  </item>
+  <item>
+    <catalog_num>Z53-12</catalog_num>
+    <name><![CDATA[Puffy Pop 3D маркери Popcorn 12 цв.]]></name>
+    <price>33.50</price>
+    <price_client>23.45</price_client>
+    <available>Да</available>
+    <barcode><![CDATA[9341736102813]]></barcode>
+    <brand><![CDATA[KIDEA]]></brand>
     <category></category>
     <color><![CDATA[N/A]]></color>
   </item>
